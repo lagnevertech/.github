@@ -4,11 +4,23 @@ labels: [bug]
 body:
   - type: textarea
     id: what
-    attributes: {label: What happened, description: "And what you expected instead"}
-    validations: {required: true}
+    attributes:
+      label: What happened?
+      description: Describe what happened and what you expected instead.
+    validations:
+      required: true
   - type: textarea
     id: steps
-    attributes: {label: Steps to reproduce}
+    attributes:
+      label: Steps to reproduce
+      description: List the steps or describe when the problem occurs.
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Who is affected, how often does it happen, and is there a workaround?
+    validations:
+      required: true
   - type: dropdown
     id: platform
     attributes: {label: Platform, options: [Android, Web, Windows, iOS, Backend, Schools site]}
