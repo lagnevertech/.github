@@ -4,8 +4,20 @@ labels: [enhancement]
 body:
   - type: textarea
     id: problem
-    attributes: {label: The student or teacher problem}
-    validations: {required: true}
+    attributes:
+      label: Problem or opportunity
+      description: Who is affected and what are they trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should users be able to do, and how would we know the change helped?
+    validations:
+      required: true
   - type: textarea
     id: idea
-    attributes: {label: Proposed solution}
+    attributes:
+      label: Proposed solution
+      description: Describe your idea or any workarounds you have tried.
