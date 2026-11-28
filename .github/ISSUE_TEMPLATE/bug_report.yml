@@ -1,0 +1,17 @@
+name: Bug report
+description: Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "And what you expected instead"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce}
+  - type: dropdown
+    id: platform
+    attributes: {label: Platform, options: [Android, Web, Windows, iOS, Backend, Schools site]}
+  - type: input
+    id: version
+    attributes: {label: App version, placeholder: "e.g. 2.2.13 (62)"}
