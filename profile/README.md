@@ -16,6 +16,7 @@ We build **Lagnever**, an AI tutor for students in Classes 6–12 and for JEE an
 | [lagnever-app](https://github.com/lagnevertech/lagnever-app) | Flutter app for Android, web and Windows |
 | [lagnever-backend-fastapi](https://github.com/lagnevertech/lagnever-backend-fastapi) | FastAPI backend on AWS |
 | [lagnever-school](https://github.com/lagnevertech/lagnever-school) | Schools site and console |
+| [lagneverplatformadmin](https://github.com/lagnevertech/lagneverplatformadmin) | Admin console (admin.lagnevertech.com) |
 | [lagnever-voice-tutor](https://github.com/lagnevertech/lagnever-voice-tutor) | Real-time voice maths tutor (open source) |
 | [lagnever-learning-knowledge-graph](https://github.com/lagnevertech/lagnever-learning-knowledge-graph) | Learning knowledge graph and student model (open source) |
 
